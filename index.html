@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="禾苗的植物王国：按文件夹层级记录根脉、枝叶、国王、友友和心动日常。">
+  <meta name="theme-color" content="#eef7df">
+  <title>禾苗的植物王国</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#app">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#/" aria-label="禾苗的植物王国首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" shape-rendering="crispEdges">
+            <rect x="14" y="14" width="4" height="14" fill="currentColor"/>
+            <rect x="10" y="18" width="4" height="4" fill="currentColor"/>
+            <rect x="6" y="10" width="8" height="8" fill="currentColor"/>
+            <rect x="10" y="14" width="8" height="4" fill="currentColor"/>
+            <rect x="18" y="6" width="8" height="8" fill="currentColor"/>
+            <rect x="18" y="14" width="8" height="4" fill="currentColor"/>
+            <rect x="24" y="18" width="4" height="4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">禾苗<small>PLANT KINGDOM</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#/" data-nav="home">首页</a>
+        <a href="#/root" data-nav="root">根脉</a>
+        <a href="#/branches" data-nav="branches">枝叶</a>
+        <a href="#/contact" data-nav="contact">方式</a>
+      </nav>
+
+      <button class="theme-toggle" id="themeButton" type="button" aria-label="切换到深色模式" title="切换深浅色模式">
+        <svg class="icon-moon" viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="8" y="4" width="8" height="2" fill="currentColor"/>
+          <rect x="6" y="6" width="4" height="2" fill="currentColor"/>
+          <rect x="4" y="8" width="4" height="8" fill="currentColor"/>
+          <rect x="6" y="16" width="4" height="2" fill="currentColor"/>
+          <rect x="8" y="18" width="8" height="2" fill="currentColor"/>
+          <rect x="16" y="16" width="2" height="2" fill="currentColor"/>
+          <rect x="14" y="8" width="4" height="8" fill="currentColor"/>
+          <rect x="12" y="6" width="4" height="2" fill="currentColor"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="8" y="8" width="8" height="8" fill="currentColor"/>
+          <rect x="10" y="10" width="4" height="4" fill="#f5e58e"/>
+          <rect x="11" y="2" width="2" height="4" fill="currentColor"/>
+          <rect x="11" y="18" width="2" height="4" fill="currentColor"/>
+          <rect x="2" y="11" width="4" height="2" fill="currentColor"/>
+          <rect x="18" y="11" width="4" height="2" fill="currentColor"/>
+          <rect x="4" y="5" width="3" height="3" fill="currentColor"/>
+          <rect x="17" y="5" width="3" height="3" fill="currentColor"/>
+          <rect x="4" y="16" width="3" height="3" fill="currentColor"/>
+          <rect x="17" y="16" width="3" height="3" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <p>© <span id="year"></span> <span id="footerName">禾苗</span> · <span id="footerNote">在植物王国里，慢慢长大。</span></p>
+      <a href="#/">回到首页 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="noscript">这个网站需要开启 JavaScript 才能显示内容。请在浏览器设置中允许 JavaScript 后刷新页面。</div>
+  </noscript>
+
+  <script src="./content.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">起伏的土地与远山</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#edf6e8"/><stop offset="1" stop-color="#d6ead4"/></linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bdd8b6"/><stop offset="1" stop-color="#84ad82"/></linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6d9b72"/><stop offset="1" stop-color="#3e7250"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="64" fill="url(#sky)"/>
+  <circle cx="910" cy="205" r="112" fill="#f4e8ae"/>
+  <path d="M0 590C180 402 330 442 478 546c153 108 304 38 470-74 95-63 177-89 252-84v512H0Z" fill="url(#hill1)"/>
+  <path d="M0 690c211-132 371-98 548 13 146 91 319 52 652-93v290H0Z" fill="url(#hill2)"/>
+  <path d="M570 900c12-162 98-259 216-345 48-35 74-79 83-133 86 107 62 208-25 291-77 73-101 121-97 187Z" fill="#f7f1df" opacity=".9"/>
+  <path d="M106 766c83-64 168-84 255-58M840 760c80-33 153-32 218 4" fill="none" stroke="#d4e5ba" stroke-width="12" stroke-linecap="round" opacity=".7"/>
+  <g fill="#395f45">
+    <path d="M1038 386c-2-46 17-80 56-101 6 45-10 79-42 104Z"/>
+    <path d="M1080 403c37-31 79-38 124-21-30 37-69 50-113 39Z"/>
+    <path d="M145 467c2-45 22-77 61-96 3 45-15 77-49 100Z"/>
+  </g>
+  <circle cx="277" cy="215" r="10" fill="#7ca47e"/>
+  <circle cx="345" cy="160" r="6" fill="#7ca47e"/>
+</svg>

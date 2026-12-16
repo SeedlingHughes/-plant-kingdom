@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">海风吹过的浅绿色海岸</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#eef6e8"/><stop offset="1" stop-color="#d1e7d4"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bc2a8"/><stop offset="1" stop-color="#5f977e"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#sky)"/>
+  <circle cx="258" cy="182" r="86" fill="#f2e5ac"/>
+  <path d="M0 440c178-31 317-14 460 55 185 90 403 87 740-9v314H0Z" fill="url(#sea)"/>
+  <path d="M0 618c213-77 434-72 663 15 170 64 347 50 537-43v210H0Z" fill="#dce9bd"/>
+  <path d="M0 704c238-52 469-38 691 43 148 54 319 32 509-66v119H0Z" fill="#7ca27f"/>
+  <path d="M164 687c74-37 141-32 201 14M710 535c73 14 143 3 211-32M875 401c60 7 113-7 160-41" fill="none" stroke="#e7f2de" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+  <g fill="#2f5c43"><path d="M906 584c0-59 23-100 70-122 3 57-18 98-58 127Z"/><path d="M951 600c42-33 88-37 137-13-37 38-82 48-131 31Z"/></g>
+</svg>

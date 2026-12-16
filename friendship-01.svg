@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 800" role="img" aria-labelledby="title">
+  <title id="title">一起分享的下午茶</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f7eb"/><stop offset="1" stop-color="#d6e7ca"/></linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#e7dfca"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#34543f" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="1100" height="800" rx="56" fill="url(#bg)"/>
+  <circle cx="880" cy="157" r="112" fill="#f3e6aa"/>
+  <path d="M0 620c220-59 418-52 594 22 168 70 337 71 506 4v154H0Z" fill="#a7c59a"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="420" cy="606" rx="131" ry="40" fill="#62866a" opacity=".35"/>
+    <path d="M300 321h243v190c0 85-54 130-122 130s-121-45-121-130Z" fill="url(#cup)"/>
+    <path d="M543 381h54c59 0 76 88 23 123-22 15-48 18-77 14" fill="none" stroke="#e7dfca" stroke-width="24"/>
+    <ellipse cx="421" cy="333" rx="121" ry="32" fill="#7f9d73"/>
+    <path d="M344 262c-14-38 23-47 8-84M414 250c-11-32 19-40 7-70M482 262c-15-38 23-47 8-84" fill="none" stroke="#bdcdb0" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="754" cy="610" rx="107" ry="34" fill="#62866a" opacity=".32"/>
+    <path d="M664 383h189v148c0 66-42 102-95 102s-94-36-94-102Z" fill="url(#cup)"/>
+    <path d="M853 432h40c44 0 59 68 18 96-18 12-38 14-58 11" fill="none" stroke="#e7dfca" stroke-width="20"/>
+    <ellipse cx="758" cy="394" rx="94" ry="25" fill="#d1aa6e"/>
+  </g>
+  <path d="M132 240c48 20 82 51 102 94M932 689c-46-13-81-39-102-78" fill="none" stroke="#7c9f7e" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 18"/>
+  <g fill="#f0deb9"><circle cx="202" cy="477" r="13"/><circle cx="248" cy="521" r="8"/><circle cx="935" cy="366" r="12"/></g>
+</svg>

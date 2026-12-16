@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+  <title id="title">方块风的电影、书本和剧本</title>
+  <rect width="800" height="520" fill="#e7f5d5"/>
+  <g opacity=".55" fill="#cfe8bd">
+    <rect x="80" y="0" width="4" height="520"/><rect x="160" y="0" width="4" height="520"/>
+    <rect x="240" y="0" width="4" height="520"/><rect x="320" y="0" width="4" height="520"/>
+    <rect x="400" y="0" width="4" height="520"/><rect x="480" y="0" width="4" height="520"/>
+    <rect x="560" y="0" width="4" height="520"/><rect x="640" y="0" width="4" height="520"/>
+    <rect x="720" y="0" width="4" height="520"/>
+    <rect x="0" y="80" width="800" height="4"/><rect x="0" y="160" width="800" height="4"/>
+    <rect x="0" y="240" width="800" height="4"/><rect x="0" y="320" width="800" height="4"/>
+    <rect x="0" y="400" width="800" height="4"/>
+  </g>
+  <rect x="80" y="90" width="300" height="220" fill="#315f47"/>
+  <rect x="104" y="114" width="252" height="140" fill="#9ac995"/>
+  <rect x="104" y="254" width="252" height="32" fill="#6da475"/>
+  <rect x="264" y="142" width="44" height="44" fill="#f5e69b"/>
+  <g fill="#e7f5d5">
+    <rect x="96" y="106" width="16" height="16"/><rect x="128" y="106" width="16" height="16"/>
+    <rect x="160" y="106" width="16" height="16"/><rect x="312" y="106" width="16" height="16"/>
+    <rect x="344" y="106" width="16" height="16"/>
+  </g>
+  <rect x="300" y="328" width="440" height="116" fill="#f5e69b"/>
+  <rect x="324" y="304" width="392" height="132" fill="#fffdf1"/>
+  <rect x="508" y="304" width="24" height="132" fill="#d4c38f"/>
+  <g fill="#aebea6">
+    <rect x="356" y="342" width="120" height="12"/><rect x="356" y="374" width="120" height="12"/>
+    <rect x="544" y="342" width="136" height="12"/><rect x="544" y="374" width="100" height="12"/>
+  </g>
+  <rect x="520" y="228" width="24" height="116" fill="#4f8762"/>
+  <rect x="520" y="212" width="24" height="16" fill="#f5c6d1"/>
+  <g fill="#f5c6d1">
+    <rect x="640" y="110" width="60" height="20"/><rect x="620" y="130" width="100" height="20"/>
+    <rect x="640" y="150" width="20" height="20"/>
+  </g>
+  <g fill="#f6e69b">
+    <rect x="100" y="380" width="20" height="20"/><rect x="80" y="400" width="60" height="20"/><rect x="100" y="420" width="20" height="20"/>
+  </g>
+</svg>

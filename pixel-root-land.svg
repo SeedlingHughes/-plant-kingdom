@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+  <title id="title">方块风土地与山丘</title>
+  <rect width="800" height="520" fill="#e7f5d5"/>
+  <g opacity=".55" fill="#cfe8bd">
+    <rect x="80" y="0" width="4" height="520"/><rect x="160" y="0" width="4" height="520"/>
+    <rect x="240" y="0" width="4" height="520"/><rect x="320" y="0" width="4" height="520"/>
+    <rect x="400" y="0" width="4" height="520"/><rect x="480" y="0" width="4" height="520"/>
+    <rect x="560" y="0" width="4" height="520"/><rect x="640" y="0" width="4" height="520"/>
+    <rect x="720" y="0" width="4" height="520"/>
+    <rect x="0" y="80" width="800" height="4"/><rect x="0" y="160" width="800" height="4"/>
+    <rect x="0" y="240" width="800" height="4"/><rect x="0" y="320" width="800" height="4"/>
+    <rect x="0" y="400" width="800" height="4"/>
+  </g>
+  <rect x="600" y="70" width="80" height="80" fill="#f6e69b"/>
+  <rect x="580" y="90" width="20" height="40" fill="#f6e69b"/>
+  <rect x="680" y="90" width="20" height="40" fill="#f6e69b"/>
+  <g fill="#fbfff4">
+    <rect x="100" y="100" width="120" height="20"/><rect x="80" y="120" width="160" height="20"/>
+    <rect x="100" y="140" width="120" height="20"/>
+    <rect x="470" y="180" width="80" height="20"/><rect x="450" y="200" width="120" height="20"/>
+    <rect x="470" y="220" width="80" height="20"/>
+  </g>
+  <g fill="#9fce91">
+    <rect x="0" y="300" width="240" height="220"/>
+    <rect x="40" y="260" width="160" height="40"/>
+    <rect x="80" y="220" width="80" height="40"/>
+    <rect x="520" y="280" width="280" height="240"/>
+    <rect x="560" y="240" width="200" height="40"/>
+    <rect x="600" y="200" width="120" height="40"/>
+  </g>
+  <g fill="#6fa678">
+    <rect x="0" y="380" width="800" height="140"/>
+    <rect x="160" y="340" width="160" height="40"/>
+    <rect x="480" y="340" width="140" height="40"/>
+  </g>
+  <g fill="#4f8660">
+    <rect x="0" y="460" width="800" height="60"/>
+    <rect x="300" y="420" width="180" height="40"/>
+  </g>
+  <g fill="#f7e7b1">
+    <rect x="390" y="520" width="40" height="80"/>
+    <rect x="370" y="480" width="80" height="40"/>
+    <rect x="350" y="440" width="120" height="40"/>
+  </g>
+  <g fill="#2d5b42">
+    <rect x="112" y="280" width="16" height="40"/><rect x="96" y="296" width="48" height="16"/>
+    <rect x="696" y="264" width="16" height="48"/><rect x="680" y="280" width="48" height="16"/>
+  </g>
+</svg>

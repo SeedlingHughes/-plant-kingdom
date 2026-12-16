@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">晨雾里的山野小路</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f1f7ec"/><stop offset="1" stop-color="#d6e9d1"/></linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#79a27d"/><stop offset="1" stop-color="#426e50"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#sky)"/>
+  <circle cx="885" cy="183" r="94" fill="#f3e6a9"/>
+  <path d="M0 560c166-168 309-253 462-157 109 68 207 64 312-8 150-103 291-89 426 64v341H0Z" fill="#adcba4"/>
+  <path d="M0 620c177-77 343-72 518 32 160 95 358 75 682-84v232H0Z" fill="url(#mountain)"/>
+  <path d="M584 800c6-104 51-182 135-235 55-35 78-81 70-138 68 77 59 161-21 224-74 58-105 99-106 149Z" fill="#f4eedc"/>
+  <path d="M292 347c61-31 116-27 164 12M740 452c59-25 113-19 161 18" fill="none" stroke="#eef5e8" stroke-width="16" stroke-linecap="round" opacity=".72"/>
+  <g fill="#264c38"><path d="M177 546c0-49 20-83 60-103 2 48-16 82-49 106Z"/><path d="M218 562c37-29 78-33 120-13-31 34-71 44-113 30Z"/></g>
+</svg>

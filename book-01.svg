@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 800" role="img" aria-labelledby="title">
+  <title id="title">风翻开的书页与植物书签</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f6eb"/><stop offset="1" stop-color="#dbe8d2"/></linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#ece4cf"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#31523e" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1100" height="800" rx="56" fill="url(#bg)"/>
+  <circle cx="234" cy="193" r="124" fill="#c3d9b5" opacity=".7"/>
+  <g filter="url(#shadow)">
+    <path d="M175 584c119-41 237-51 354-30 27 5 44-6 58-34 28 33 57 45 88 37 87-25 174-17 262 24l-10 97c-98-37-188-44-270-21-31 9-54 2-70-21-45 30-87 38-126 24-99-33-193-27-286 18Z" fill="#355f47"/>
+    <path d="M173 552c114-38 233-49 356-31 26 4 43-6 58-32 24 30 54 42 90 35 91-20 176-13 255 21l15-177c-97-34-187-38-270-13-29 9-52 22-70 40-31-27-65-37-102-30-110 21-218 17-322-12Z" fill="url(#page)"/>
+    <path d="M587 524V374" stroke="#d4c6a6" stroke-width="5"/>
+    <path d="M232 387c82-8 160 2 234 30M228 439c81-6 159 5 234 32M683 418c78-20 158-26 238-16M687 469c75-18 152-23 230-14" fill="none" stroke="#b3b8a7" stroke-width="9" stroke-linecap="round"/>
+    <path d="M676 379c42-70 89-93 142-68-17 63-63 92-137 89Z" fill="#7da07e"/>
+    <path d="M715 502c-13-64 6-110 57-139 31 56 17 106-38 149Z" fill="#a8c38f"/>
+  </g>
+  <path d="M84 156c43 31 68 66 76 105M997 664c-29-46-38-88-27-126" fill="none" stroke="#809e80" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 18"/>
+</svg>
